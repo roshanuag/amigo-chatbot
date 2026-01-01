@@ -1,0 +1,18 @@
+elements = {
+    "hydrogen": (1, "H"), "helium": (2, "He"), "lithium": (3, "Li"),
+    "beryllium": (4, "Be"), "boron": (5, "B"), "carbon": (6, "C"),
+    "nitrogen": (7, "N"), "oxygen": (8, "O"), "fluorine": (9, "F"),
+    "neon": (10, "Ne"), "sodium": (11, "Na"), "magnesium": (12, "Mg"),
+    "aluminium": (13, "Al"), "silicon": (14, "Si"), "phosphorus": (15, "P"),
+    "sulfur": (16, "S"), "chlorine": (17, "Cl"), "argon": (18, "Ar"),
+    "potassium": (19, "K"), "calcium": (20, "Ca"), "iron": (26, "Fe"),
+    "copper": (29, "Cu"), "zinc": (30, "Zn"), "silver": (47, "Ag"),
+    "gold": (79, "Au")
+}
+
+def get_element(name):
+    key = name.lower().strip()
+    if key in elements:
+        num, sym = elements[key]
+        return f"{key.capitalize()} -> Symbol: {sym}, Atomic No: {num}"
+    return "element not in list"

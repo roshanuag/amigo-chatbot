@@ -1,0 +1,20 @@
+import math
+
+def compound_interest(p, r, t):
+    amt = p * ((1 + r / 100) ** t)
+    return round(amt, 2), round(amt - p, 2)
+
+def quad_roots(a, b, c):
+    d = (b ** 2) - (4 * a * c)
+    if d < 0:
+        return "no real roots"
+    r1 = (-b + math.sqrt(d)) / (2 * a)
+    r2 = (-b - math.sqrt(d)) / (2 * a)
+    return round(r1, 2), round(r2, 2)
+
+def temp_convert(val, mode):
+    if mode == "c2f":
+        return round((val * 9 / 5) + 32, 2)
+    elif mode == "f2c":
+        return round((val - 32) * 5 / 9, 2)
+    return val

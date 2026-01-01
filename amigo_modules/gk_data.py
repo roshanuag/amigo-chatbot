@@ -1,0 +1,17 @@
+capitals = {
+    "andhra pradesh": {"capital": "Amaravati", "year": "2014"},
+    "arunachal pradesh": {"capital": "Itanagar", "year": "1987"},
+    "assam": {"capital": "Dispur", "year": "1947"},
+    "bihar": {"capital": "Patna", "year": "1912"},
+    "uttarakhand": {"capital": "Dehradun", "year": "2000"},
+    "india": {"capital": "New Delhi", "year": "1947"},
+    "japan": {"capital": "Tokyo", "year": "1868"},
+    "usa": {"capital": "Washington DC", "year": "1790"}
+}
+
+def find_capital(place):
+    p = place.lower().strip()
+    if p in capitals:
+        info = capitals[p]
+        return f"{place.title()} - Capital: {info['capital']}, Est: {info['year']}"
+    return None

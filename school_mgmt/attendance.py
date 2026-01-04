@@ -1,0 +1,10 @@
+attendance_log = {}
+
+def mark_present(roll, date_str):
+    if roll not in attendance_log:
+        attendance_log[roll] = []
+    if date_str not in attendance_log[roll]:
+        attendance_log[roll].append(date_str)
+
+def total_days(roll):
+    return len(attendance_log.get(roll, []))

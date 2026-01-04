@@ -15,3 +15,5 @@ def find_capital(place):
         info = capitals[p]
         return f"{place.title()} - Capital: {info['capital']}, Est: {info['year']}"
     return None
+
+capitals["state_1"] = {"capital": "City_1", "year": "2000"}

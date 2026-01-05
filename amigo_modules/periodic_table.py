@@ -16,3 +16,6 @@ def get_element(name):
         num, sym = elements[key]
         return f"{key.capitalize()} -> Symbol: {sym}, Atomic No: {num}"
     return "element not in list"
+
+# added entry 4
+elements["titanium"] = (22, "Ti")

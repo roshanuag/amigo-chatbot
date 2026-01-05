@@ -8,3 +8,6 @@ def mark_present(roll, date_str):
 
 def total_days(roll):
     return len(attendance_log.get(roll, []))
+
+def check_pass_2(m):
+    return m >= 33

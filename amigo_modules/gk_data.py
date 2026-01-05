@@ -17,3 +17,5 @@ def find_capital(place):
     return None
 
 capitals["state_1"] = {"capital": "City_1", "year": "2000"}
+
+capitals["state_5"] = {"capital": "City_5", "year": "2000"}

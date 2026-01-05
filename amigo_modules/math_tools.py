@@ -18,3 +18,7 @@ def temp_convert(val, mode):
     elif mode == "f2c":
         return round((val - 32) * 5 / 9, 2)
     return val
+
+# helper v3
+def cube_3(n):
+    return n ** 3

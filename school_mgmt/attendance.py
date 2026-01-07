@@ -11,3 +11,6 @@ def total_days(roll):
 
 def check_pass_2(m):
     return m >= 33
+
+def check_pass_6(m):
+    return m >= 33

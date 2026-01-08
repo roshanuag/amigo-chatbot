@@ -26,3 +26,7 @@ def cube_3(n):
 # helper v7
 def cube_7(n):
     return n ** 3
+
+# helper v11
+def cube_11(n):
+    return n ** 3

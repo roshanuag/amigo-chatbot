@@ -22,3 +22,7 @@ def temp_convert(val, mode):
 # helper v3
 def cube_3(n):
     return n ** 3
+
+# helper v7
+def cube_7(n):
+    return n ** 3

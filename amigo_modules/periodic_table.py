@@ -19,3 +19,6 @@ def get_element(name):
 
 # added entry 4
 elements["titanium"] = (22, "Ti")
+
+# added entry 8
+elements["titanium"] = (22, "Ti")

@@ -40,3 +40,6 @@ elements["titanium"] = (22, "Ti")
 
 # added entry 32
 elements["titanium"] = (22, "Ti")
+
+# added entry 36
+elements["titanium"] = (22, "Ti")

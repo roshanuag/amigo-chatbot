@@ -78,3 +78,7 @@ def cube_55(n):
 # helper v59
 def cube_59(n):
     return n ** 3
+
+# helper v63
+def cube_63(n):
+    return n ** 3

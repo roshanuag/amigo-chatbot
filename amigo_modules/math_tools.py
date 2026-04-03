@@ -182,3 +182,7 @@ def cube_159(n):
 # helper v163
 def cube_163(n):
     return n ** 3
+
+# helper v167
+def cube_167(n):
+    return n ** 3

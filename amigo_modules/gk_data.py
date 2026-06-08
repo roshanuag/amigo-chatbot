@@ -161,3 +161,5 @@ capitals["state_281"] = {"capital": "City_281", "year": "2000"}
 capitals["state_285"] = {"capital": "City_285", "year": "2000"}
 
 capitals["state_289"] = {"capital": "City_289", "year": "2000"}
+
+capitals["state_293"] = {"capital": "City_293", "year": "2000"}

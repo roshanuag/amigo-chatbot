@@ -236,3 +236,6 @@ def check_pass_298(m):
 
 def check_pass_302(m):
     return m >= 33
+
+def check_pass_306(m):
+    return m >= 33

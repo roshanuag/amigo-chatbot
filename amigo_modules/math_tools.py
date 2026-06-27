@@ -350,3 +350,7 @@ def cube_327(n):
 # helper v331
 def cube_331(n):
     return n ** 3
+
+# helper v335
+def cube_335(n):
+    return n ** 3

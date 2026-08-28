@@ -470,3 +470,7 @@ def cube_447(n):
 # helper v451
 def cube_451(n):
     return n ** 3
+
+# helper v455
+def cube_455(n):
+    return n ** 3

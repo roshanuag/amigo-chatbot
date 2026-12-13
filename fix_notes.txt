@@ -1,0 +1,1 @@
+fixed KeyError/TypeError when asking for Arunachal Pradesh capital (string instead of dict)

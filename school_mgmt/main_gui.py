@@ -45,3 +45,10 @@ tk.Button(root, text="Add Student", command=add_student, bg="#2e7d32", fg="white
 
 if __name__ == "__main__":
     root.mainloop()
+
+def delete_selected():
+    sel = listbox.curselection()
+    if sel:
+        listbox.delete(sel[0])
+
+tk.Button(root, text="Remove Selected", command=delete_selected).pack(pady=4)
